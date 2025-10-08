@@ -1,4 +1,3 @@
-# class-diagram-navigability
 # 🧭 Navigabilité dans les diagrammes UML et mapping avec JPA
 
 Ce document explique les **différents types de navigabilité** (`---->`, `<----`, etc.) utilisés dans les **diagrammes de classes UML**, et leur **correspondance en Java avec JPA/Hibernate**.
